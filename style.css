@@ -1,0 +1,30 @@
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-left: 40px;
+}
+
+h1 {
+    text-decoration: underline;
+    
+}
+
+.image2 {
+    height: 200px;
+    width: 300px;
+}
+
+.image3 {
+    height: 200px;
+    width: 300px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px; 
+  }
+  
+.container > div {
+    padding: 20px;
+    text-align: center;
+  }
